@@ -1,0 +1,6 @@
+{
+  "name": "TMA recap",
+  "description": "An elegant video analyzer that generates Myanmar subtitles (SRT) and a TikTok recap story voiceover script using Gemini AI, with AI speech synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
